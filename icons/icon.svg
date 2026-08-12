@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="110" fill="#0e1a2c"/>
+  <!-- شبكة بلورية مكعبة: خلية وحدة مبسّطة بروح علم المواد -->
+  <rect x="216" y="96" width="200" height="200" rx="6" fill="none" stroke="#fb923c" stroke-width="10" opacity="0.55"/>
+  <rect x="156" y="156" width="200" height="200" rx="6" fill="none" stroke="#ea580c" stroke-width="14"/>
+  <g stroke="#fb923c" stroke-width="9" stroke-linecap="round" opacity="0.75">
+    <line x1="156" y1="156" x2="216" y2="96"/>
+    <line x1="356" y1="156" x2="416" y2="96"/>
+    <line x1="356" y1="356" x2="416" y2="296"/>
+    <line x1="156" y1="356" x2="216" y2="296"/>
+  </g>
+  <g fill="#ea580c">
+    <circle cx="216" cy="96" r="16"/>
+    <circle cx="416" cy="96" r="16"/>
+    <circle cx="416" cy="296" r="16"/>
+    <circle cx="216" cy="296" r="16"/>
+  </g>
+  <g fill="#fdba74" stroke="#7c2d12" stroke-width="4">
+    <circle cx="156" cy="156" r="20"/>
+    <circle cx="356" cy="156" r="20"/>
+    <circle cx="356" cy="356" r="20"/>
+    <circle cx="156" cy="356" r="20"/>
+  </g>
+</svg>
