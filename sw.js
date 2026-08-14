@@ -1,9 +1,10 @@
 ﻿// عامل الخدمة: كاش كامل للعمل دون اتصال
-const CACHE_VERSION = 'v3';
+const CACHE_VERSION = 'v4';
 const CACHE_NAME = `materials-${CACHE_VERSION}`;
 
 const ASSETS = [
   './',
+  './index.html',
   './css/main.css',
   './data/concepts.js',
   './data/course.js',
